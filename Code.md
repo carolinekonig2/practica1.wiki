@@ -46,7 +46,7 @@ theme(axis.text=element_text(size=7))
 * word.freq <- sort(rowSums(m), decreasing = T)
 * library(wordcloud)
 * pal <- brewer.pal(9, "BuGn")[-(1:4)]
-* wordcloud(words = names(word.freq), freq = word.freq, min.freq = 3,
+* wordcloud(words = names(word.freq), freq = word.freq, min.freq = 25,
 random.order = F, colors = pal)
 
 
