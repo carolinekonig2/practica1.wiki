@@ -1,10 +1,10 @@
 # Biodiversidad en twitter
 
-Actualmente la biodiversidad es un tema de mayor relevancia. En este estudio pretendemos analizar como los usuarios 
+Actualmente la conservación de la biodiversidad es un tema de mayor relevancia, dada la perdida de la cantidad de  especies, del cual el declive de los polinizadores (abejas o insectos en general) es un problema en concreto.   
 
-En este proyecto se analiza los mensajes enviados sobre el termino biodiversidad en la red twitter. La búsqueda se realiza con términos en ingles, i.e. sobre 'biodiversity'.
 
 ## Recolección de datos
 
-Dado que el interés del estudio esta sobre las iniciativas relacionados
+En este estudio se pretende analizar los mensajes enviados sobre el termino biodiversidad en la red twitter. La búsqueda se realiza con términos en ingles, i.e. sobre 'biodiversity' y enfocados hacia las iniciativas para proteger o conservar la biodiversidad, por tanto la búsqueda de tweets es sobre los términos 'biodiversity+protect', 'biodiversity+conservation', 'bee+protect', 'species+protect' y 'species+conservation'. 
+
 
