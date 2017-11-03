@@ -17,7 +17,6 @@ setup_twitter_oauth(api_key, api_secret, token, token_secret)
 *  write.csv(tweets.df, "C:\\uoc\\TipoCicloDatos\\practica1\\tweets_3106\\tweets.csv")
 ### Text parsing
 * library(tm)
-* Loading required package: NLP
 *  myCorpus <- Corpus(VectorSource(tweets.df$text))
 *  removeURL <- function(x) gsub("http[^[:space:]]*", "", x)
 *  myCorpus <- tm_map(myCorpus, content_transformer(removeURL))
@@ -33,8 +32,15 @@ setup_twitter_oauth(api_key, api_secret, token, token_secret)
 control = list(wordLengths = c(1, Inf)))
 * tdm
 
-
-
+### Análisis de frecuencia de términos
+* (freq.terms <- findFreqTerms(tdm, lowfreq = 50))
+* term.freq <- rowSums(as.matrix(tdm))
+* term.freq <- subset(term.freq, term.freq >= 50)
+* df <- data.frame(term = names(term.freq), freq = term.freq)
+* library(ggplot2)
+* ggplot(df, aes(x=term, y=freq)) + geom_bar(stat="identity") +
+xlab("Terms") + ylab("Count") + coord_flip() +
+theme(axis.text=element_text(size=7))
 
 ### Funciones auxiliares
 # count word frequence
