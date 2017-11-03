@@ -26,3 +26,5 @@ A continuación se listan los términos con frecuencias superior a 40 sobre el t
 [66] "per"          "cent"    
 
 ![](/tweets_3106/termFrequence.png)
+
+
