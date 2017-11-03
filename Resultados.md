@@ -1,10 +1,9 @@
-# Resultados
-
 ## Resultado de la búsqueda de tweets
 
 La búsqueda de tweets ha reuperado un conjunto de 3106 tweets en idioma ingles. El análisis se centra principalmente en el campo 'text' de los tweets. 
 El conjunto de tweets esta disponible en formato csv en el fichero   
 [tweets.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets.csv).
+El fichero contiene 3106 tweets, cada uno descrito mediante 16 campos, que están descritos mediante. 
 
 ## Resultados del parsing del texto
 Véase los resultados reportados sobre la extracción de los términos según la frecuencia de aparición en los tweets:  
@@ -14,3 +13,27 @@ Véase los resultados reportados sobre la extracción de los términos según la
 
 Véase los resultados reportados sobre la descripción de temas sobre el texto de los tweets: 
 [Descripción de temas](https://github.com/carolinekonig2/practica1/wiki/Descripci%C3%B3n-de-temas)
+
+Proporcionamos el conjunto de mensajes segmentados según una agrupación.
+ de los términos empleados en el mensaje. El resultado son 15 ficheros de mensajes que corresponden a los 15 agrupaciones obtenidos a partir del algoritmo de clustering K-means:
+*  [tweets_c1.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c1.csv).
+*  [tweets_c2.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c2.csv).
+*  [tweets_c3.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c3.csv).
+*  [tweets_c4.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c4.csv).
+*  [tweets_c5.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c5.csv).
+*  [tweets_c6.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c6.csv).
+*  [tweets_c7.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c7.csv).
+*  [tweets_c8.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c8.csv).
+*  [tweets_c9.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c9.csv).
+*  [tweets_c10.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c10.csv).
+*  [tweets_c11.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c11.csv).
+*  [tweets_c12.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c12.csv).
+*  [tweets_c13.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c13.csv).
+*  [tweets_c14.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c14.csv).
+*  [tweets_c15.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c15.csv).
+
+
+
+
+
+
