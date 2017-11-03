@@ -20,3 +20,15 @@
 * tdm <- TermDocumentMatrix(myCorpus,
 control = list(wordLengths = c(1, Inf)))
 * tdm
+
+
+
+
+### Funciones auxiliares
+# count word frequence
+wordFreq <- function(corpus, word) {
+results <- lapply(corpus,
+function(x) { grep(as.character(x), pattern=paste0("nn<",word)) }
+)
+sum(unlist(results))
+}
