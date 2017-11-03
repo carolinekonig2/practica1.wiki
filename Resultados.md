@@ -21,8 +21,9 @@ La siguiente imagen muestra mediante una nube de palabras los términos mas frec
 Véase los resultados reportados sobre la descripción de temas sobre el texto de los tweets: 
 [Descripción de temas](https://github.com/carolinekonig2/practica1/wiki/Descripci%C3%B3n-de-temas)
 
-Proporcionamos el conjunto de mensajes segmentados según una agrupación.
- de los términos empleados en el mensaje. El resultado son 15 ficheros de mensajes que corresponden a los 15 agrupaciones obtenidos a partir del algoritmo de clustering K-means:
+Proporcionamos el conjunto de mensajes segmentados según una agrupación mediante clustering sobre los términos empleados en el mensaje. El fichero [cluster_terms.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/cluster_terms.csv) contiene una descripción de los 15 agrupaciones hallados. Cada agrupación (cluster) esta identificado mediante un identificador numérico (id) y 5 palabras (campos t1 -t5).  
+
+ El resultado son 15 ficheros de mensajes que corresponden a los 15 agrupaciones obtenidos a partir del algoritmo de clustering K-means:
 *  [tweets_c1.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c1.csv).
 *  [tweets_c2.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c2.csv).
 *  [tweets_c3.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c3.csv).
