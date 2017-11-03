@@ -1,6 +1,9 @@
 # Resultados
 
 ## Resultado de la búsqueda de tweets
+
+La búsqueda de tweets ha reuperado un conjunto de 3106 tweets en idioma ingles. Nuestro análisis se centra en el campo 'text' de los tweets. 
+
 ## Resultados del parsing del texto
 Tras aplicar el parsing del texto a palabras obtenemos una matriz que relaciona palabras y documentos (termDocumentMatix o tdm): 
 
