@@ -24,6 +24,7 @@ A continuación se listan los términos con frecuencias superior a 40 sobre el t
 [56] "dead"         "spooky"       "support"      "good"         "spending"    
 [61] "wild"         "spent"        "cmscop"       "actually"     "worked"      
 [66] "per"          "cent"    
+[[https://github.com/carolinekonig2/repository/blob/master/tweets_3106/termFrequence.png|alt=tf]]
 
 ![](/tweets_3106/termFrequence.png)
 
