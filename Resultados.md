@@ -28,9 +28,9 @@ A continuación se listan los términos con frecuencias superior a 40 sobre el t
 ![](/tweets_3106/termFrequence.png)
 
 (freq.terms <- findFreqTerms(tdm, lowfreq = 170))
- [1] "act"          "endangered"   "help"         "plz"          "protect"     
- [6] "sign"         "species"      "australia"    "biodiversity" "conservation"
-[11] "worlds"       "loss"         "new"         
+*  [1] "act"          "endangered"   "help"         "plz"          "protect"     
+*  [6] "sign"         "species"      "australia"    "biodiversity" "conservation"
+* [11] "worlds"       "loss"         "new"         
 
 ## Topic modelling
 ### Descripción de temas mediante términos
