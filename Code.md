@@ -87,9 +87,9 @@ fit <- hclust(distMatrix, method = "ward")
 * rect.hclust(fit, k = 10)
 ### Funciones auxiliares
 # count word frequence
-wordFreq <- function(corpus, word) {
-results <- lapply(corpus,
-function(x) { grep(as.character(x), pattern=paste0("nn<",word)) }
-)
-sum(unlist(results))
-}
+* wordFreq <- function(corpus, word) {
+* results <- lapply(corpus,
+* function(x) { grep(as.character(x), pattern=paste0("nn<",word)) }
+* )
+* sum(unlist(results))
+* }
