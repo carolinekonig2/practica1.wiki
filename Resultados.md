@@ -70,3 +70,20 @@ A continuación se muestra una agrupación de los 3106 mensajes mediante cluster
 *  cluster 13: protect species endangered act help
 *  cluster 14: australia biodiversity loss new act 
 *  cluster 15: conservation species new help protect 
+
+La carpeta 
+c1=172
+c2=245
+c3=218
+c4=212
+c5=89
+c6=8
+c7=55
+c8=620
+c9=649
+c10=154
+c11=9 
+c12=42
+c13=173
+c14=33
+c15=427
