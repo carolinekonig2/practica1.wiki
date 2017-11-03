@@ -6,7 +6,7 @@ La búsqueda de tweets ha reuperado un conjunto de 3106 tweets en idioma ingles.
 
 ## Resultados del parsing del texto
 Tras aplicar el parsing del texto a palabras obtenemos una matriz que relaciona palabras y documentos (termDocumentMatix o tdm): 
-
+### Terminos frecuentes
 A continuación se listan los términos con frecuencias superior a 40 sobre el tdm generado ((freq.terms <- findFreqTerms(tdm, lowfreq = 40))): 
 
  [1] "act"          "endangered"   "help"         "plz"          "protect"     
@@ -24,3 +24,4 @@ A continuación se listan los términos con frecuencias superior a 40 sobre el t
 [56] "dead"         "spooky"       "support"      "good"         "spending"    
 [61] "wild"         "spent"        "cmscop"       "actually"     "worked"      
 [66] "per"          "cent"    
+
