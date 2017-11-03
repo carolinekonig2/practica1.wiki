@@ -32,9 +32,9 @@ Un análisis de las interrelaciones entre los términos mas frecuentes da origen
 [[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/termGraph1.png|alt=tg]]
 [[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/termGraph2.png|alt=tg]]
 
-
+Los gráficos de nodos se han generado para los 12 términos mas frecuentes: 
 
 (freq.terms <- findFreqTerms(tdm, lowfreq = 170))
 *  [1] "act"          "endangered"   "help"         "plz"          "protect"     
 *  [6] "sign"         "species"      "australia"    "biodiversity" "conservation"
-* [11] "worlds"       "loss"         "new"         
+* [11] "worlds"       "loss"                
