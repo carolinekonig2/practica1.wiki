@@ -35,8 +35,7 @@ A continuación se listan los términos con frecuencias superior a 40 sobre el t
 ## Topic modelling
 ### Descripción de temas mediante términos
 
-  Topic 1 
-                                      "endangered, protect, species, help, act, sign, plz, congress, tell, petition" 
+ *  Topic 1     "endangered, protect, species, help, act, sign, plz, congress, tell, petition" 
                                                                                                             * Topic 2 
             "biodiversity, conservation, working, views, photo, now, environmental, sustainability, pacific, photos" 
                                                                                                            *  Topic 3 
