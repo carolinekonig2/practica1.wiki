@@ -3,6 +3,12 @@
 Tras aplicar el parsing del texto a palabras obtenemos una matriz que relaciona palabras y documentos (termDocumentMatix o tdm):
  
 ### Terminos frecuentes
+
+El siguiente grafico muestra la relación entre la frecuencia de un termino medidos por numero de veces que aparece en un documento (tweet): 
+
+[[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/termFrequence.png|alt=tf]]
+
+
 A continuación se listan los términos con frecuencias superior a 40 sobre el tdm generado ((freq.terms <- findFreqTerms(tdm, lowfreq = 40))): 
 
  [1] "act"          "endangered"   "help"         "plz"          "protect"     
@@ -21,12 +27,11 @@ A continuación se listan los términos con frecuencias superior a 40 sobre el t
 [61] "wild"         "spent"        "cmscop"       "actually"     "worked"      
 [66] "per"          "cent"    
 
-El siguiente grafico muestra la relación entre la frecuencia de un termino medidos por numero de veces que aparece en un documento (tweet): 
 
-[[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/termFrequence.png|alt=tf]]
+El siguiente grafico muestra la relación entre los 13 términos mas frecuentes: 
 
+[[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/termGraph.png|alt=tg]]
 
-![](/tweets_3106/termFrequence.png)
 
 (freq.terms <- findFreqTerms(tdm, lowfreq = 170))
 *  [1] "act"          "endangered"   "help"         "plz"          "protect"     
