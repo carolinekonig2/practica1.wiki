@@ -1,16 +1,16 @@
-tweets<-searchTwitter('biodiversity+conservation OR biodiversity+protect OR bee+protect OR species+protect OR species+conservation -filter:retweets',n=2500, lang="en")
+* tweets<-searchTwitter('biodiversity+conservation OR biodiversity+protect OR bee+protect OR species+protect OR species+conservation -filter:retweets',n=2500, lang="en")
 
-tweets.df <- twListToDF(tweets)
- write.csv(tweets.df, "C:\\uoc\\TipoCicloDatos\\practica1\\tweets_3106\\tweets.csv")
-library(tm)
-Loading required package: NLP
- myCorpus <- Corpus(VectorSource(tweets.df$text))
- removeURL <- function(x) gsub("http[^[:space:]]*", "", x)
- myCorpus <- tm_map(myCorpus, content_transformer(removeURL))
- removeNumPunct <- function(x) gsub("[^[:alpha:][:space:]]*", "", x)
- myCorpus <- tm_map(myCorpus, content_transformer(removeNumPunct))
- myCorpus <- tm_map(myCorpus, stripWhitespace)
- myCorpus <- Corpus(VectorSource(tweets.df$text))
- myStopwords <- c(setdiff(stopwords('english'), c("biodiversity", "protect")),
-                  "use", "see", "used", "via", "amp","a","the","i","you","we","for","among","at","us","can","cant","be","will")
- myCorpus <- tm_map(myCorpus, removeWords, myStopwords)
+* tweets.df <- twListToDF(tweets)
+*  write.csv(tweets.df, "C:\\uoc\\TipoCicloDatos\\practica1\\tweets_3106\\tweets.csv")
+* library(tm)
+* Loading required package: NLP
+*  myCorpus <- Corpus(VectorSource(tweets.df$text))
+*  removeURL <- function(x) gsub("http[^[:space:]]*", "", x)
+*  myCorpus <- tm_map(myCorpus, content_transformer(removeURL))
+*  removeNumPunct <- function(x) gsub("[^[:alpha:][:space:]]*", "", x)
+*  myCorpus <- tm_map(myCorpus, content_transformer(removeNumPunct))
+*  myCorpus <- tm_map(myCorpus, stripWhitespace)
+*  myCorpus <- Corpus(VectorSource(tweets.df$text))
+*  myStopwords <- c(setdiff(stopwords('english'), c("biodiversity", "protect","conservation)),
+                   "use", "see", "used", "via", "amp","a","the","i","you","we","for","among","at","us","can","cant","be","will")
+*  myCorpus <- tm_map(myCorpus, removeWords, myStopwords)
