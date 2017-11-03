@@ -63,6 +63,14 @@ random.order = F, colors = pal)
 geom_density(position = "stack")
 
 
+### Clustering 
+
+* tdm2 <- removeSparseTerms(tdm, sparse = 0.95)
+* m2 <- as.matrix(tdm2)
+* distMatrix <- dist(scale(m2))
+fit <- hclust(distMatrix, method = "ward")
+* plot(fit)
+* rect.hclust(fit, k = 10)
 ### Funciones auxiliares
 # count word frequence
 wordFreq <- function(corpus, word) {
