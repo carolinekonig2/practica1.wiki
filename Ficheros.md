@@ -10,9 +10,9 @@ Véase los resultados reportados sobre la extracción de los términos según la
 [Terminos Frecuentes](https://github.com/carolinekonig2/practica1/wiki/Terminos-frecuentes)
 
 Un análisis de los términos mas frecuentemente utilizados en los tweets esta disponible en el fichero [frequTerm.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/frequTerm.csv).
-El fichero contiene 175 entradas indicando según un rango los términos según su frecuencia de aparición: cada entrada esta descrito mediante un identificador numérico que indica el rango y la palabra.  
+El fichero contiene 175 entradas indicando según un ranking en frecuencia de aparición los términos: cada entrada esta descrito mediante un identificador numérico que indica el puesto en el ranking de frecuencia y la palabra correspondiente.  
 
-La siguiente imagen muestra mediante una nube de palabras los términos mas frecuentes y mas descriptivos del conjunto de tweets analizados: 
+La siguiente imagen muestra mediante una nube de palabras de forma grafica los términos mas frecuentes y mas descriptivos del conjunto de tweets analizados: 
 [[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/wordCloud.png|alt=wC]]
 
 
