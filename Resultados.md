@@ -50,3 +50,23 @@ A continuación se listan los términos con frecuencias superior a 40 sobre el t
 1. "wildlife, species, protect, new, orangutan, news, environment, great, endangered, forests"                                                                                                             
 1. "conservation, species, saving, endangered, dead, spooky, bodies, world, billion, spent"                                                                                                         
 1. "conservation, species, migratory, animal, efforts, cmscop, protected, hope, convention, love"  
+
+## Agrupamientos de mensajes (Clustering)
+
+A continuación se muestra una agrupación de los 3106 mensajes mediante clustering con K-means:
+
+* cluster 1: conservation new help protect sign 
+*  cluster 2: species endangered new act help
+*  cluster 3: biodiversity loss australia worlds new 
+*  cluster 4: endangered act protect species sign 
+*  cluster 5: protect biodiversity conservation species worlds 
+*  cluster 6: australia worlds biodiversity act endangered 
+*  cluster 7: biodiversity conservation worlds australia loss 
+*  cluster 8: biodiversity conservation loss new help
+*  cluster 9: protect species help new act 
+*  cluster 10: endangered conservation species act help 
+*  cluster 11: species loss australia conservation act
+*  cluster 12: species biodiversity conservation new endangered 
+*  cluster 13: protect species endangered act help
+*  cluster 14: australia biodiversity loss new act 
+*  cluster 15: conservation species new help protect 
