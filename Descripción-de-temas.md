@@ -41,3 +41,9 @@ A continuación se muestra una agrupación de los 3106 mensajes mediante cluster
 *  cluster 13: protect species endangered act help (173)
 *  cluster 14: australia biodiversity loss new act (33)
 *  cluster 15: conservation species new help protect (427)
+
+El siguiente gráfico muestra la relación entre mensajes y tema (topic): 
+
+[[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/topicModeling.png|alt=tm]]
+
+
