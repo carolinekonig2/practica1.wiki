@@ -73,23 +73,17 @@ geom_density(position = "stack")
 * kmeansResult <- kmeans(m3, k)
 * round(kmeansResult$centers, digits = 3)
 * for (i in 1:k) {
-* cat(paste("cluster ", i, ": ", sep = ""))
-* s <- sort(kmeansResult$centers[i, ], decreasing = T)
-* cat(names(s)[1:5], "nn")
-*  print(tweets[which(kmeansResult$cluster==i)])
-* }
+ cat(paste("cluster ", i, ": ", sep = ""))
+ s <- sort(kmeansResult$centers[i, ], decreasing = T)
+ cat(names(s)[1:5], "nn")
+  print(tweets[which(kmeansResult$cluster==i)])
+ }
 
-
-
-* distMatrix <- dist(scale(m2))
-fit <- hclust(distMatrix, method = "ward")
-* plot(fit)
-* rect.hclust(fit, k = 10)
 ### Funciones auxiliares
 # count word frequence
 * wordFreq <- function(corpus, word) {
-* results <- lapply(corpus,
-* function(x) { grep(as.character(x), pattern=paste0("nn<",word)) }
-* )
-* sum(unlist(results))
-* }
+results <- lapply(corpus,
+ function(x) { grep(as.character(x), pattern=paste0("nn<",word)) }
+ )
+ sum(unlist(results))
+ }
