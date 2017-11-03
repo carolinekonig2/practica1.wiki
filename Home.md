@@ -10,18 +10,20 @@ El objetivo es recuperar un conjunto de tweets y realizar, en primer lugar, un a
 Esta información tanto sobre los términos mas frecuentes como también la aportada sobre las agrupaciones esta pensado para aportar conocimiento sobre los términos relacionados con la conservación de la biodiversidad. Esta información por supuesto es puntual, dado que el conjunto de tweets es recién y no abarca un periodo de tiempo demasiado largo.  
 
 
-### Recolección de datos
+### Recolección de tweets
 Los tweets se recoleccionan utilizando la librería twitterR de RStudio mediante búsqueda por los siguientes términos:
 
 tweets<-searchTwitter('biodiversity+conservation OR biodiversity+protect OR bee+protect OR species+protect OR species+conservation -filter:retweets',n=5000, lang="en")
 
 La búsqueda ha proporcionado 3106 tweets (excluyendo retweets) en ingles sobre los términos buscados.
 
-La página [Terminos Frecuentes](https://github.com/carolinekonig2/practica1/wiki/Resultado--Terminos-frecuentes) explica el método utilizado y los resultados de la búsqueda de los términos mas frecuentes. 
-La página[Descripción de temas](https://github.com/carolinekonig2/practica1/wiki/Resultado--Descripci%C3%B3n-de-temas) explica el método de modelado de temas (topic modeling) y agrupamiento (clustering) para obtener descripciones sobre los agrupamientos de los mensajes. 
 
+###  Análisis de los tweets
 
+* La página [Terminos Frecuentes](https://github.com/carolinekonig2/practica1/wiki/Resultado--Terminos-frecuentes) explica el método utilizado y los resultados de la búsqueda de los términos mas frecuentes. 
 
-La página [Ficheros](https://github.com/carolinekonig2/practica1/wiki/Ficheros)  describe los diferentes ficheros resultado de la extracción de información sobre los tweets relacionados con biodiversidad. 
+* La página[Descripción de temas](https://github.com/carolinekonig2/practica1/wiki/Resultado--Descripci%C3%B3n-de-temas) explica el método de modelado de temas (topic modeling) y agrupamiento (clustering) para obtener descripciones sobre los agrupamientos de los mensajes. 
 
-La página [R Code](https://github.com/carolinekonig2/practica1/wiki/R-Code) resume el código de programación en R utilizado para la recolección de los tweets y el posterior análisis. 
+* La página [Ficheros](https://github.com/carolinekonig2/practica1/wiki/Ficheros)  describe los diferentes ficheros resultado de la extracción de información sobre los tweets relacionados con biodiversidad. 
+
+* La página [R Code](https://github.com/carolinekonig2/practica1/wiki/R-Code) resume el código de programación en R utilizado para la recolección de los tweets y el posterior análisis. 
