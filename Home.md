@@ -1,12 +1,12 @@
 # Biodiversidad en twitter
 
-Actualmente la conservación de la biodiversidad es un tema de mayor relevancia, dada la perdida de la cantidad de  especies, del cual el declive de los polinizadores (abejas o insectos en general) es un problema en concreto.   
+Actualmente la conservación de la biodiversidad es un tema de mayor relevancia a consecuencia de la perdida de la cantidad de  especies. del cual el declive de los polinizadores (abejas o insectos en general) es un problema en concreto.   
 
 
 ## Recolección de datos
 
 En este estudio se pretende analizar los mensajes enviados sobre el termino biodiversidad en la red twitter. La búsqueda se realiza con términos en ingles, i.e. sobre 'biodiversity' y enfocados hacia las iniciativas para proteger o conservar la biodiversidad, por tanto la búsqueda de tweets es sobre los términos 'biodiversity+protect', 'biodiversity+conservation', 'bee+protect', 'species+protect' y 'species+conservation'. 
 
-tweets<-searchTwitter('biodiversity+conservation OR biodiversity+protect OR bee+protect OR species+protect OR species+conservation -filter:retweets',n=2500, lang="en")
+tweets<-searchTwitter('biodiversity+conservation OR biodiversity+protect OR bee+protect OR species+protect OR species+conservation -filter:retweets',n=5000, lang="en")
 
-La búsqueda ha proporcionado 2500 tweets (excluyendo retweets) en ingles sobre los términos buscados.
+La búsqueda ha proporcionado 3106 tweets (excluyendo retweets) en ingles sobre los términos buscados.
