@@ -1,6 +1,6 @@
 # Biodiversidad en twitter
 
-La conservación de la biodiversidad es en la actualidad un tema de mayor relevancia a consecuencia de la rápida y a veces inexplicable perdida de especies.  Por ejemplo el declive de los polinizadores (abejas o insectos en general) es un problema en concreto, que se considera importante a nivel global. En este estudio se pretende analizar los mensajes enviados sobre el termino biodiversidad en la red twitter para extraer información sobre los temas relacionados con la conservación de la biodiversidad. 
+La conservación de la biodiversidad es en la actualidad un tema de mayor relevancia a consecuencia de la rápida y a veces inexplicable perdida de especies.  Por ejemplo el declive de los polinizadores (abejas o insectos en general) es un problema en concreto, que se considera importante a nivel mundial. En este estudio se pretende analizar los mensajes enviados sobre el termino biodiversidad en la red twitter para extraer información sobre los temas relacionados con la conservación de la biodiversidad. 
 
 
 ## Objetivo
