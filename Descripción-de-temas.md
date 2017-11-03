@@ -1,7 +1,11 @@
 ## Descripción de temas mediante términos
 
+Un análisis de los términos mas frecuentes permite extraer temas (topics) del conjunto de mensajes o crear grupos (clusters) de los mensajes.
 
 ### Topic modelling
+
+Un análisis mediante topic modelling extrae los siguientes 15 temas del conjunto de mensajes. Cada tema esta descrito con 10 términos: 
+
    1.   "endangered, protect, species, help, act, sign, plz, congress, tell, petition" 
 1. "biodiversity, conservation, working, views, photo, now, environmental, sustainability, pacific, photos" 
 1. "biodiversity, conservation, species, protect, blog, funds, photo, wild, need, lost"                                                                                                                   
@@ -20,39 +24,20 @@
 
 ## Agrupamientos de mensajes (Clustering)
 
-A continuación se muestra una agrupación de los 3106 mensajes mediante clustering con K-means:
+A continuación se muestra una agrupación de los 3106 mensajes mediante clustering con K-means (Para cada cluster se indica el numero de mensajes asociado al cluster entre paréntesis):
 
-* cluster 1: conservation new help protect sign 
-*  cluster 2: species endangered new act help
-*  cluster 3: biodiversity loss australia worlds new 
-*  cluster 4: endangered act protect species sign 
-*  cluster 5: protect biodiversity conservation species worlds 
-*  cluster 6: australia worlds biodiversity act endangered 
-*  cluster 7: biodiversity conservation worlds australia loss 
-*  cluster 8: biodiversity conservation loss new help
-*  cluster 9: protect species help new act 
-*  cluster 10: endangered conservation species act help 
-*  cluster 11: species loss australia conservation act
-*  cluster 12: species biodiversity conservation new endangered 
-*  cluster 13: protect species endangered act help
-*  cluster 14: australia biodiversity loss new act 
-*  cluster 15: conservation species new help protect 
-
-
-
-La carpeta 
-c1=172
-c2=245
-c3=218
-c4=212
-c5=89
-c6=8
-c7=55
-c8=620
-c9=649
-c10=154
-c11=9 
-c12=42
-c13=173
-c14=33
-c15=427
+* cluster 1: conservation new help protect sign (172)
+*  cluster 2: species endangered new act help (245)
+*  cluster 3: biodiversity loss australia worlds new (218) 
+*  cluster 4: endangered act protect species sign (212)
+*  cluster 5: protect biodiversity conservation species worlds (89) 
+*  cluster 6: australia worlds biodiversity act endangered (8)
+*  cluster 7: biodiversity conservation worlds australia loss (55)
+*  cluster 8: biodiversity conservation loss new help (620)
+*  cluster 9: protect species help new act (649)
+*  cluster 10: endangered conservation species act help (154)
+*  cluster 11: species loss australia conservation act (9)
+*  cluster 12: species biodiversity conservation new endangered (42)
+*  cluster 13: protect species endangered act help (173)
+*  cluster 14: australia biodiversity loss new act (33)
+*  cluster 15: conservation species new help protect (427)
