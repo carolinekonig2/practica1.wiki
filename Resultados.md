@@ -37,7 +37,8 @@ A continuación se listan los términos con frecuencias superior a 40 sobre el t
 
   1.   "endangered, protect, species, help, act, sign, plz, congress, tell, petition" 
 1. "biodiversity, conservation, working, views, photo, now, environmental, sustainability, pacific, photos" 
-1. "biodiversity, conservation, species, protect, blog, funds, photo, wild, need, lost"                                                                                                                          1.  "protect, species, endangered, must, people, native, wood, detectives, german, planet" 
+1. "biodiversity, conservation, species, protect, blog, funds, photo, wild, need, lost"                                                                                                                   
+1. "protect, species, endangered, must, people, native, wood, detectives, german, planet" 
 1. "conservation, species, research, funding, new, s, hunting, saves, proves, invasive"                                                                                                            
 1. "conservation, biodiversity, global, spending, loss, new, species, change, study, predicted" 
 1. "species, protect, biodiversity, conservation, extinction, chimpanzees, leopards, giraffes, protection, threatened" 
