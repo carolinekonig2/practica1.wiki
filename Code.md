@@ -10,7 +10,7 @@
 *  removeNumPunct <- function(x) gsub("[^[:alpha:][:space:]]*", "", x)
 *  myCorpus <- tm_map(myCorpus, content_transformer(removeNumPunct))
 *  myCorpus <- tm_map(myCorpus, stripWhitespace)
-*  myCorpus <- Corpus(VectorSource(tweets.df$text))
 *  myStopwords <- c(setdiff(stopwords('english'), c("biodiversity", "protect","conservation)),
                    "use", "see", "used", "via", "amp","a","the","i","you","we","for","among","at","us","can","cant","be","will")
 *  myCorpus <- tm_map(myCorpus, removeWords, myStopwords)
+* myCorpus <- tm_map(myCorpus, content_transformer(tolower))
