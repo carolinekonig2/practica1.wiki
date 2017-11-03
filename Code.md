@@ -67,6 +67,20 @@ geom_density(position = "stack")
 
 * tdm2 <- removeSparseTerms(tdm, sparse = 0.95)
 * m2 <- as.matrix(tdm2)
+* m3 <- t(m2) # transpose the matrix to cluster documents (tweets)
+* set.seed(122) # set a fixed random seed
+* k <- 15 # number of clusters
+* kmeansResult <- kmeans(m3, k)
+* round(kmeansResult$centers, digits = 3)
+* for (i in 1:k) {
+* cat(paste("cluster ", i, ": ", sep = ""))
+* s <- sort(kmeansResult$centers[i, ], decreasing = T)
+* cat(names(s)[1:5], "nn")
+*  print(tweets[which(kmeansResult$cluster==i)])
+* }
+
+
+
 * distMatrix <- dist(scale(m2))
 fit <- hclust(distMatrix, method = "ward")
 * plot(fit)
