@@ -57,6 +57,12 @@ random.order = F, colors = pal)
 * term <- terms(lda, 7) # first 10 terms of every topic
 (* term <- apply(term, MARGIN = 2, paste, collapse = ", "))
 
+* topics <- topics(lda) # 1st topic identified for every document (tweet)
+* topics <- data.frame(date=as.Date.character(tweets.df$created), topic=topics)
+* ggplot(topics, aes(date, fill = term[topic])) +
+geom_density(position = "stack")
+
+
 ### Funciones auxiliares
 # count word frequence
 wordFreq <- function(corpus, word) {
