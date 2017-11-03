@@ -1,6 +1,10 @@
 # Resultados
 
-Resultados para listar los términos con frecuencias superior a 40 sobre el tdm generado ((freq.terms <- findFreqTerms(tdm, lowfreq = 40))): 
+## Resultado de la búsqueda de tweets
+## Resultados del parsing del texto
+Tras aplicar el parsing del texto a palabras obtenemos una matriz que relaciona palabras y documentos (termDocumentMatix o tdm): 
+
+A continuación se listan los términos con frecuencias superior a 40 sobre el tdm generado ((freq.terms <- findFreqTerms(tdm, lowfreq = 40))): 
 
  [1] "act"          "endangered"   "help"         "plz"          "protect"     
  [6] "sign"         "species"      "australia"    "biodiversity" "conservation"
