@@ -44,6 +44,6 @@ A continuación se muestra una agrupación de los 3106 mensajes mediante cluster
 
 El siguiente gráfico muestra la relación entre mensajes y tema (topic): 
 
-[[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/topicModeling.png|alt=tm]]
+[[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/topicModeling1.png|alt=tm1]]
 
 
