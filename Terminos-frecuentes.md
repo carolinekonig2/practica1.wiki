@@ -28,9 +28,11 @@ A continuación se listan los términos con frecuencias superior a 40 sobre el t
 [66] "per"          "cent"    
 
 
-El siguiente grafico muestra la relación entre los 13 términos mas frecuentes: 
+Los siguientes dos gráficos muestran la relación entre los 13 términos mas frecuentes: 
 
-[[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/termGraph.png|alt=tg]]
+[[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/termGraph1.png|alt=tg]]
+[[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/termGraph2.png|alt=tg]]
+
 
 
 (freq.terms <- findFreqTerms(tdm, lowfreq = 170))
