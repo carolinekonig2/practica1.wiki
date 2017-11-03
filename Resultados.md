@@ -9,6 +9,7 @@ El fichero contiene 3106 tweets, cada uno descrito mediante 16 campos, que está
 Véase los resultados reportados sobre la extracción de los términos según la frecuencia de aparición en los tweets:  
 [Terminos Frecuentes](https://github.com/carolinekonig2/practica1/wiki/Terminos-frecuentes)
 
+La siguiente imagen muestra mediante una nube de palabras los términos mas frecuentes y mas descriptivos del conjunto de tweets analizados: 
 [[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/wordCloud.png|alt=wC]]
 
 
