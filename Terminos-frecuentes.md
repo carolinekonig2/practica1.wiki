@@ -4,12 +4,12 @@ Tras aplicar el parsing del texto a palabras obtenemos una matriz que relaciona 
  
 ### Terminos frecuentes
 
-El siguiente grafico muestra la relación entre la frecuencia de un termino medidos por numero de veces que aparece en un documento (tweet): 
+El siguiente gráfico muestra la relación entre la frecuencia de aparición de un termino en un documento (tweet): 
 
 [[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/termFrequence1.png|alt=tf1]]
 
 
-A continuación se listan los términos con frecuencias superior a 40 sobre el tdm generado ((freq.terms <- findFreqTerms(tdm, lowfreq = 40))): 
+A continuación se listan los términos mas frecuentemente utilizados en el conjunto de mensajes. Se muestran los terminos con frecuencia de aparición superior a 40  según los datos del tdm ((freq.terms <- findFreqTerms(tdm, lowfreq = 40))): 
 
  [1] "act"          "endangered"   "help"         "plz"          "protect"     
  [6] "sign"         "species"      "australia"    "biodiversity" "conservation"
@@ -27,8 +27,7 @@ A continuación se listan los términos con frecuencias superior a 40 sobre el t
 [61] "wild"         "spent"        "cmscop"       "actually"     "worked"      
 [66] "per"          "cent"    
 
-
-Los siguientes dos gráficos muestran la relación entre los 13 términos mas frecuentes: 
+Un análisis de las interrelaciones entre los términos mas frecuentes da origen a los dos siguientes gráficos de nodos: 
 
 [[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/termGraph1.png|alt=tg]]
 [[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/termGraph2.png|alt=tg]]
