@@ -37,7 +37,7 @@ Proporcionamos el conjunto de mensajes segmentados según una agrupación median
 *  [tweets_c15.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets_c15.csv).
 
 
-
+El fichero [topicModeling.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/topicModeling.csv) contiene la descripción de cada tema (topic) con 10 términos según el método de topic modeling. El fichero contiene 15 temas identificados por un identificador numérico (id) y 10 palabras características (t1-t10). 
 
 
 
