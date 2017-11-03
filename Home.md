@@ -7,4 +7,6 @@ Actualmente la conservación de la biodiversidad es un tema de mayor relevancia,
 
 En este estudio se pretende analizar los mensajes enviados sobre el termino biodiversidad en la red twitter. La búsqueda se realiza con términos en ingles, i.e. sobre 'biodiversity' y enfocados hacia las iniciativas para proteger o conservar la biodiversidad, por tanto la búsqueda de tweets es sobre los términos 'biodiversity+protect', 'biodiversity+conservation', 'bee+protect', 'species+protect' y 'species+conservation'. 
 
+tweets<-searchTwitter('biodiversity+conservation OR biodiversity+protect OR bee+protect OR species+protect OR species+conservation -filter:retweets',n=2500, lang="en")
 
+La búsqueda ha proporcionado 2500 tweets (excluyendo retweets) en ingles sobre los términos buscados.
