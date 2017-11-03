@@ -1,0 +1,19 @@
+# Resultados
+
+Resultados para listar los términos con frecuencias superior a 40 sobre el tdm generado ((freq.terms <- findFreqTerms(tdm, lowfreq = 40))): 
+
+ [1] "act"          "endangered"   "help"         "plz"          "protect"     
+ [6] "sign"         "species"      "australia"    "biodiversity" "conservation"
+
+[11] "worlds"       "worst"        "habitat"      "saving"       "loss"        
+[16] "offender"     "secondworst"  "great"        "new"          "working"     
+[21] "environment"  "orangutan"    "bee"          "one"          "now"         
+[26] "funds"        "views"        "news"         "research"     "marine"      
+[31] "need"         "nature"       "world"        "funding"      "just"        
+[36] "billion"      "people"       "save"         "photo"        "congress"    
+[41] "countries"    "wildlife"     "migratory"    "responsible"  "nations"     
+[46] "global"       "seven"        "extinction"   "animals"      "work"        
+[51] "protection"   "study"        "animal"       "threatened"   "bodies"      
+[56] "dead"         "spooky"       "support"      "good"         "spending"    
+[61] "wild"         "spent"        "cmscop"       "actually"     "worked"      
+[66] "per"          "cent"    
