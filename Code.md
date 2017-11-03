@@ -1,3 +1,15 @@
+### Conexión a API de twitter
+library(twitteR)
+library(RCurl)
+library(RJSONIO)
+library(stringr)
+api_key <- "iEwt" # From dev.twitter.com
+api_secret <- "IeWR.." # From dev.twitter.com
+token <- "922.." # From dev.twitter.com
+token_secret <- "Pi.."
+
+setup_twitter_oauth(api_key, api_secret, token, token_secret)
+
 ### Recolección de tweets
 * tweets<-searchTwitter('biodiversity+conservation OR biodiversity+protect OR bee+protect OR species+protect OR species+conservation -filter:retweets',n=2500, lang="en")
 
