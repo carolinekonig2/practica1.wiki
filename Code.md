@@ -49,7 +49,13 @@ theme(axis.text=element_text(size=7))
 * wordcloud(words = names(word.freq), freq = word.freq, min.freq = 25,
 random.order = F, colors = pal)
 
+### Topic modelling
 
+* dtm <- as.DocumentTermMatrix(tdm)
+* library(topicmodels)
+* lda <- LDA(dtm, k = 15) # find 15 topics
+* term <- terms(lda, 7) # first 10 terms of every topic
+(* term <- apply(term, MARGIN = 2, paste, collapse = ", "))
 
 ### Funciones auxiliares
 # count word frequence
