@@ -6,7 +6,7 @@ Tras aplicar el parsing del texto a palabras obtenemos una matriz que relaciona 
 
 El siguiente grafico muestra la relación entre la frecuencia de un termino medidos por numero de veces que aparece en un documento (tweet): 
 
-[[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/termFrequence.png|alt=tf]]
+[[https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/termFrequence1.png|alt=tf1]]
 
 
 A continuación se listan los términos con frecuencias superior a 40 sobre el tdm generado ((freq.terms <- findFreqTerms(tdm, lowfreq = 40))): 
