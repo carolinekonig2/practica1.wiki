@@ -1,7 +1,9 @@
+### Recolección de tweets
 * tweets<-searchTwitter('biodiversity+conservation OR biodiversity+protect OR bee+protect OR species+protect OR species+conservation -filter:retweets',n=2500, lang="en")
 
 * tweets.df <- twListToDF(tweets)
 *  write.csv(tweets.df, "C:\\uoc\\TipoCicloDatos\\practica1\\tweets_3106\\tweets.csv")
+### Text parsing
 * library(tm)
 * Loading required package: NLP
 *  myCorpus <- Corpus(VectorSource(tweets.df$text))
@@ -14,3 +16,7 @@
                    "use", "see", "used", "via", "amp","a","the","i","you","we","for","among","at","us","can","cant","be","will")
 *  myCorpus <- tm_map(myCorpus, removeWords, myStopwords)
 * myCorpus <- tm_map(myCorpus, content_transformer(tolower))
+### Term Document Matrix
+* tdm <- TermDocumentMatrix(myCorpus,
+control = list(wordLengths = c(1, Inf)))
+* tdm
