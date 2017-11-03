@@ -3,7 +3,7 @@
 La búsqueda de tweets ha reuperado un conjunto de 3106 tweets en idioma ingles. El análisis se centra principalmente en el campo 'text' de los tweets. 
 El conjunto de tweets esta disponible en formato csv en el fichero   
 [tweets.csv](https://github.com/carolinekonig2/practica1/blob/master/tweets_3106/tweets.csv).
-El fichero contiene 3106 tweets, cada uno descrito mediante 16 campos, que son los habituales obtenidos mediante búsqueda con la librería twitterR: 
+El fichero contiene 3106 tweets, cada uno descrito mediante 16 campos, que son los habituales obtenidos mediante búsqueda con la librería twitterR ( "ID","text","favorited","favoriteCount","replyToSN","created","truncated","replyToSID","id","replyToUID","statusSource","screenName","retweetCount","isRetweet","retweeted","longitude","latitude")
 
 ## Resultados del parsing del texto
 Véase los resultados reportados sobre la extracción de los términos según la frecuencia de aparición en los tweets:  
