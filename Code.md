@@ -41,6 +41,15 @@ control = list(wordLengths = c(1, Inf)))
 * ggplot(df, aes(x=term, y=freq)) + geom_bar(stat="identity") +
 xlab("Terms") + ylab("Count") + coord_flip() +
 theme(axis.text=element_text(size=7))
+### WordCloud representación 
+* m <- as.matrix(tdm)
+* word.freq <- sort(rowSums(m), decreasing = T)
+* library(wordcloud)
+* pal <- brewer.pal(9, "BuGn")[-(1:4)]
+* wordcloud(words = names(word.freq), freq = word.freq, min.freq = 3,
+random.order = F, colors = pal)
+
+
 
 ### Funciones auxiliares
 # count word frequence
