@@ -20,8 +20,7 @@ La búsqueda ha proporcionado 3106 tweets (excluyendo retweets) en ingles sobre 
 
 ###  Análisis de los tweets
 
-* La página [Terminos Frecuentes](https://github.com/carolinekonig2/practica1/wiki/Resultado--Terminos-frecuentes) explica el método utilizado y los resultados de la búsqueda de los términos mas frecuentes. 
-
+* La página [Terminos Frecuentes](https://github.com/carolinekonig2/practica1/wiki/Resultado-Terminos-frecuentes) explica el método utilizado y los resultados de la búsqueda de los términos mas frecuentes. 
 * La página [Descripción de temas](https://github.com/carolinekonig2/practica1/wiki/Resultado--Descripci%C3%B3n-de-temas) explica el método de modelado de temas (topic modeling) y agrupamiento (clustering) para obtener descripciones sobre los agrupamientos de los mensajes. 
 
 * La página [Ficheros](https://github.com/carolinekonig2/practica1/wiki/Ficheros)  describe los diferentes ficheros resultado de la extracción de información sobre los tweets relacionados con biodiversidad. 
